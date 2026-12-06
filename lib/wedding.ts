@@ -17,6 +17,8 @@ export type WeddingScheduleEvent = {
   description?: string;
 };
 
+const bankAccountNumber = "BE92 0018 6704 8623";
+
 export const wedding = {
   couple: {
     groom: "Dries Van Handenhove",
@@ -88,7 +90,8 @@ export const wedding = {
   dresscode: "Christmas Chic",
 
   gift:
-    "Jullie aanwezigheid is voor ons het mooiste cadeau. Wie ons daarnaast graag iets schenkt, kan vrijblijvend een bijdrage doen via BE92 0018 6704 8623.",
+    `Jullie aanwezigheid is voor ons het mooiste cadeau. Wie ons daarnaast graag iets schenkt, kan vrijblijvend een bijdrage doen via ${bankAccountNumber}.`,
+  bankAccountNumber,
 
   hotels: [
     {

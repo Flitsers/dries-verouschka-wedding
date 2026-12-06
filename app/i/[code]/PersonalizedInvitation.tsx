@@ -2,6 +2,7 @@ import type { InvitationType } from "@/app/i/[code]/invitation-types";
 import PersonalizedHero from "@/components/invitation/PersonalizedHero";
 import Navbar, { type NavigationLink } from "@/components/layout/Navbar";
 import RSVPConfirmation from "@/components/rsvp/RSVPConfirmation";
+import Cadeautip from "@/components/sections/Cadeautip";
 import Footer from "@/components/sections/Footer";
 import WeddingDayTimeline, {
   type TimelineEvent,
@@ -127,10 +128,6 @@ function getPracticalItems(): PracticalItem[] {
       title: "Dresscode",
       text: "De outfit die je aandoet met een kerstfeestje, maar een tikkeltje eleganter.",
     },
-    {
-      title: "Cadeau",
-      text: wedding.gift,
-    },
   ];
 }
 
@@ -188,6 +185,7 @@ export default function PersonalizedInvitation({
           description={locationCopyByInvitationType[invitationType]}
         />
         <WeddingPractical items={getPracticalItems()} />
+        <Cadeautip accountNumber={wedding.bankAccountNumber} />
         <WeddingHotels />
         <WeddingDresscode includeDinnerReference={invitationType !== "evening_only"} />
         <WeddingFaq includesStadhuis={includesStadhuis} />
