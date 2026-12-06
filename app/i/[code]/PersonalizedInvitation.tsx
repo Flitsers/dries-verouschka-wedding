@@ -42,6 +42,7 @@ type Props = {
 const navigationLinks: readonly NavigationLink[] = [
   { name: "Onze dag", href: "#planning" },
   { name: "Locatie", href: "#locatie" },
+  { name: "Cadeautip", href: "#cadeautip" },
   { name: "Praktisch", href: "#praktisch" },
   { name: "Hotels", href: "#hotels" },
   { name: "Dresscode", href: "#dresscode" },
@@ -184,8 +185,8 @@ export default function PersonalizedInvitation({
           title="Waar we samen vieren"
           description={locationCopyByInvitationType[invitationType]}
         />
-        <WeddingPractical items={getPracticalItems()} />
         <Cadeautip accountNumber={wedding.bankAccountNumber} />
+        <WeddingPractical items={getPracticalItems()} />
         <WeddingHotels />
         <WeddingDresscode includeDinnerReference={invitationType !== "evening_only"} />
         <WeddingFaq includesStadhuis={includesStadhuis} />
